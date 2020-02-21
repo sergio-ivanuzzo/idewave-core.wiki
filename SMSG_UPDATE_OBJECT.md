@@ -219,3 +219,5 @@ PlayerField.COINAGE
     UpdateObjectFlags.UPDATEFLAG_SELF.value
 )
 ```
+
+Data for player spawn fields is builded by special managers (`ObjectManager`, `UnitManager` and `PlayerManager`)
