@@ -1,7 +1,11 @@
+### Intro
+
 This is **world packet** which can be used for spawning new or changing existing objects.
 <br/>
 <br/>
 <br/>
+
+### General structure
 
 In general, it has next structure:
 <br/>
@@ -11,7 +15,10 @@ In general, it has next structure:
 
 <br/>
 <br/>
-where each batch in turn has next structure:
+
+### Batch structure
+
+Each batch in turn has next structure:
 <br/>
 <br/>
 <br/>
@@ -20,6 +27,8 @@ where each batch in turn has next structure:
 <br/>
 <br/>
 <br/>
+
+#### Update Type
 
 `update_type` here may take next values:
 ```
@@ -31,7 +40,11 @@ OUT_OF_RANGE_OBJECTS     = 4
 NEAR_OBJECTS             = 5
 ```
 
+#### Guid
+
 `guid` contains of mask and guid. When you send unpacked guid you also send `0xff` mask (already implemented). Otherwise, packed guid already includes needed mask.
+
+#### Object Type
 
 `object_type` may take next values:
 ```
@@ -46,6 +59,9 @@ CORPSE          = 7  # 0x81 (object, corpse)
 ```
 <br/>
 <br/>
+
+#### Movement Data
+
 Movement data contains of next parts:
 <br/>
 <br/>
@@ -53,7 +69,9 @@ Movement data contains of next parts:
 ![Movement data structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Wiki/Images/UpdatePct3.png "Movement data structure")
 <br/>
 <br/>
-Update flags:
+
+##### Update Flags
+
 ```
 UPDATEFLAG_NONE                     = 0x0000
 UPDATEFLAG_SELF                     = 0x0001
@@ -66,6 +84,8 @@ UPDATEFLAG_HAS_POSITION             = 0x0040
 ```
 <br/>
 <br/>
+
+##### Movement Flags
 
 Movement flags contains of next values:
 ```
@@ -99,9 +119,11 @@ HOVER              = 0x40000000
 <br/>
 <br/>
 
+#### Builder data
+
 Builder data contains of `number of mask blocks`, `mask blocks` and `update data`. `UpdateBlocksBuilder` builds this part depend on update object fields list.
 
-#### Examples
+### Examples
 
 1. You want to **spawn player**. You need:
 - player spawn fields. Currently in project uses next fields:
@@ -187,7 +209,7 @@ PlayerField.COINAGE
 ```
 - player's data (loaded from db)
 - as `guid` we use player's `id` field.
-- as `update_type` we use 'CREATE_OBJECT2'
+- as `update_type` we use [CREATE_OBJECT2](#update-type)
 - as `update_flags` for movement we use
 ```
 (
