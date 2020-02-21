@@ -98,4 +98,5 @@ HOVER              = 0x40000000
 
 <br/>
 <br/>
+
 Builder data contains of `number of mask blocks`, `mask blocks` and `update data`.
