@@ -1,13 +1,25 @@
 This is **world packet** which can be used for spawning new or changing existing objects.
+<br/>
+<br/>
+<br/>
 
 In general, it has next structure:
+<br/>
+<br/>
 
 ![SMSG_UPDATE_OBJECT structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Wiki/Images/UpdatePct1.png "SMSG_UPDATE_OBJECT structure")
 
-
+<br/>
+<br/>
 where each batch in turn has next structure:
+<br/>
+<br/>
+<br/>
 
 ![batch structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Wiki/Images/UpdatePct2.png "batch structure")
+<br/>
+<br/>
+<br/>
 
 `update_type` here may take next values:
 ```
@@ -32,6 +44,10 @@ GAME_OBJECT     = 5  # 0x21 (object, game_object)
 DYNAMIC_OBJECT  = 6  # 0x41 (object, dynamic_object)
 CORPSE          = 7  # 0x81 (object, corpse)
 ```
-
+<br/>
+<br/>
 Movement data contains of next parts:
+<br/>
+<br/>
+
 ![Movement data structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Wiki/Images/UpdatePct3.png "Movement data structure")
