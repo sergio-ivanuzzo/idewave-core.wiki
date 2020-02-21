@@ -95,3 +95,7 @@ WATERWALKING       = 0x10000000        # prevent unit from falling through water
 SAFE_FALL          = 0x20000000        # active rogue safe fall spell (passive)
 HOVER              = 0x40000000
 ```
+
+<br/>
+<br/>
+Builder data contains of `number of mask blocks`, `mask blocks` and `update data`.
