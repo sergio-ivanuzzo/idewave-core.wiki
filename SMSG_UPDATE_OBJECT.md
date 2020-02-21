@@ -53,6 +53,19 @@ Movement data contains of next parts:
 ![Movement data structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Wiki/Images/UpdatePct3.png "Movement data structure")
 <br/>
 <br/>
+Update flags:
+```
+UPDATEFLAG_NONE                     = 0x0000
+UPDATEFLAG_SELF                     = 0x0001
+UPDATEFLAG_TRANSPORT                = 0x0002
+UPDATEFLAG_HAS_ATTACKING_TARGET     = 0x0004
+UPDATEFLAG_LOWGUID                  = 0x0008
+UPDATEFLAG_HIGHGUID                 = 0x0010
+UPDATEFLAG_LIVING                   = 0x0020
+UPDATEFLAG_HAS_POSITION             = 0x0040
+```
+<br/>
+<br/>
 Movement flags contains of next values:
 ```
 NONE               = 0x00000000
