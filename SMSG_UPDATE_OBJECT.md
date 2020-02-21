@@ -66,6 +66,7 @@ UPDATEFLAG_HAS_POSITION             = 0x0040
 ```
 <br/>
 <br/>
+
 Movement flags contains of next values:
 ```
 NONE               = 0x00000000
