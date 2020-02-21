@@ -32,3 +32,6 @@ GAME_OBJECT     = 5  # 0x21 (object, game_object)
 DYNAMIC_OBJECT  = 6  # 0x41 (object, dynamic_object)
 CORPSE          = 7  # 0x81 (object, corpse)
 ```
+
+Movement data contains of next parts:
+![Movement data structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Wiki/Images/UpdatePct3.png "Movement data structure")
