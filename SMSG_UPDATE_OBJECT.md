@@ -2,12 +2,12 @@ This is **world packet** which can be used for spawning new or changing existing
 
 In general, it has next structure:
 
-![](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Docs/Images/UpdatePct1.png)
+![SMSG_UPDATE_OBJECT structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Docs/Images/UpdatePct1.png)
 
 
 where each batch in turn has next structure:
 
-![](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Docs/Images/UpdatePct2.png)
+![batch structure](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Docs/Images/UpdatePct2.png)
 
 `update_type` here may take next values:
 ```
