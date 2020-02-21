@@ -99,4 +99,4 @@ HOVER              = 0x40000000
 <br/>
 <br/>
 
-Builder data contains of `number of mask blocks`, `mask blocks` and `update data`.
+Builder data contains of `number of mask blocks`, `mask blocks` and `update data`. UpdateBlocksBuilder builds this part depend on update object fields list.
