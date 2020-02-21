@@ -210,7 +210,7 @@ PlayerField.COINAGE
 - player's data (loaded from db)
 - as `guid` we use player's `id` field.
 - as `update_type` we use [CREATE_OBJECT2](#update-type)
-- as `update_flags` for movement we use
+- as `update_flags` for [movement](#update-flags) we use
 ```
 (
     UpdateObjectFlags.UPDATEFLAG_LIVING.value |
