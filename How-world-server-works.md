@@ -12,3 +12,5 @@ In parallel with **world server** also **WorldManager** runned. It runs bunch of
 How callback works:
 
 ![](https://github.com/sergio-ivanuzzo/idewave-core/blob/master/Wiki/Images/Workflow2.png)
+
+For broadcasting packets to players `PlayerManager` should be used, for broadcast packets to units `UnitsManager` should be used.
